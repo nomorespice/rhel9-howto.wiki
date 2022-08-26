@@ -16,7 +16,8 @@ Red Hat Enterprise Linux 9 provides core operating system functions and capabili
 > - Add any required initial RPM packages
 > - Modify the domain resolultion information
 
-```bashtext
+```bash
+text
 url --url=http://192.168.1.10/rhel90
 lang en_US.UTF-8
 keyboard --vckeymap=us --xlayouts='us'
@@ -88,7 +89,7 @@ EOT
 
 %end
 reboot
-
+```
 ## Post Kickstart Commands
 
 ### Configure the sshd service
